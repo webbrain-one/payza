@@ -1,3 +1,5 @@
+
+
 <h1>Payza</h1>
 
 Payza allows to connect your Ruby on Rails application to the Payza API.
@@ -26,7 +28,7 @@ live:
 <pre>
 #This example is for the mass pay api.
 
-p = Payza.new(true) # true mean "use sandbox"
+p = Payza::Payza.new(true) # true mean "use sandbox"
 data = {
       :currency => "USD",
       :testmode => "1",
